@@ -1,0 +1,70 @@
+.sidebar {
+  width: 64px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 0;
+  border-right: 1px solid #eceff3;
+  height: 100vh;
+}
+
+.profile-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #ffb200;
+  margin: 12px 0;
+}
+
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  align-items: center;
+}
+
+.sidebar-nav-top {
+  flex-grow: 1;
+  align-items: center;
+}
+
+.sidebar-nav-bottom {
+  margin-top: auto;
+}
+
+.nav-item {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  border-radius: 10px;
+  color: #79838f;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.nav-item:hover {
+  background-color: #f3f6f9;
+  color: #ffb200;
+}
+
+.nav-item.active {
+  background-color: #ffb200;
+  color: #ffffff;
+}
+
+.nav-item.top-item {
+  color: #ffb200; /* sparkle always highlighted */
+  margin-bottom: 8px;
+}

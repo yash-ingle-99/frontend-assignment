@@ -1,0 +1,107 @@
+.main-layout {
+  display: flex;
+  height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.content-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: hidden;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: #ffffff;
+  border-bottom: 1px solid #eceff3;
+}
+
+.title-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Updated tabs to match the stepper style */
+.tabs {
+  display: flex;
+  justify-content: center; /* center them together */
+  align-items: center;
+  background: transparent;
+  padding: 0;
+  gap: 40px; /* control spacing between steps */
+}
+
+.tab-item {
+  position: relative;
+  text-align: center;
+  font-weight: 600;
+  color: #999;
+  padding: 20px 0 0; /* slightly reduced top padding */
+  background: transparent;
+  border-radius: 0;
+  cursor: pointer;
+}
+
+.tab-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px; /* slightly thinner */
+  border-radius: 4px;
+  background: #e0e0e0;
+}
+.tab-item.active {
+  color: #ffb200;
+}
+
+
+.tab-item.active::before {
+  background: linear-gradient(to right, #ffb200, #ffeb3b);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.save-btn-top {
+  padding: 8px 14px;
+  border: 1px solid #e6e9ee;
+  background: #fff;
+  border-radius: 6px;
+  color: #666;
+  cursor: pointer;
+}
+
+.make-btn-top {
+  padding: 8px 14px;
+  border: none;
+  background: #ffb200;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.content-area {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* Ensure chat takes ~55% and form ~45% similar to reference */
+.content-area > .chat-interface {
+  flex-basis: 55%;
+  max-width: 55%;
+}
+.content-area > .target-form {
+  flex-basis: 45%;
+  max-width: 45%;
+}
